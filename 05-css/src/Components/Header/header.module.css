@@ -1,0 +1,17 @@
+.header{
+  display: flex;
+  background-color: aquamarine;
+  justify-content: space-between;
+  padding: 15px;
+  font-size: 20px;
+  width: 100%;
+}
+
+.btn{
+    background-color: white;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 8px;
+    display: flex;
+}

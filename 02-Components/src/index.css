@@ -1,0 +1,23 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.card{
+  background-color: burlywood;
+  border-radius: 10px;
+  margin: 20px;
+  padding: 20px;
+
+}
+.nav{
+  background:rgb(203, 249, 134);
+  padding: 20px;
+  margin: 5px;
+
+}
